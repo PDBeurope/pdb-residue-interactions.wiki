@@ -9,4 +9,4 @@ Refer links below for the detailed documentation with examples demonstrating the
 
 ## Working Example
 * [PDB Residue Interactions Plugin demo](https://embed.plnkr.co/plunk/fyawwgR2CBAI0e0s)
-* [PDB Residue Interactions web-component demo](https://embed.plnkr.co/plunk/62ag4CFPRU56z6ca)
+* [PDB Residue Interactions web-component demo](https://embed.plnkr.co/plunk/V41FkQx3AoMTsCyI)
