@@ -1,6 +1,6 @@
 # PDB Residue Interactions
 
-**PDB Residue Interactions is available as a JS plugin and as a Web-compenent (custom HTML Element)**
+**PDB Residue Interactions is available as a JS plugin and as a Web-component (custom HTML Element)**
 
 ## Setup
 Refer links below for the detailed documentation with examples demonstrating the setup and use of both the implementations
